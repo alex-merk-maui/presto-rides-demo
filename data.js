@@ -8,7 +8,7 @@ const CATS = {
 };
 const CARS = [
   { id:'lexus-nx200t',   make:'Lexus',      model:'NX 200t',     year:2016, cls:'signature', seats:5, color:'Gold',      n:10, yt:'YIOlya3z1kY', feats:['Roof bars'], d:'A quiet, comfortable SUV with a tan interior and crossbars on the roof.' },
-  { id:'infiniti-qx60',  make:'Infiniti',   model:'QX60',        year:2014, cls:'signature', seats:7, color:'Turquoise', n:10, yt:'XwMWT7Q8gCY', feats:['Third row','Sunroof'], d:'Three rows, seven seats and a sunroof. Room for the family without driving a van.' },
+  { id:'infiniti-qx60',  make:'Infiniti',   model:'QX60',        year:2014, cls:'signature', seats:7, color:'White', n:10, yt:'XwMWT7Q8gCY', feats:['Third row','Sunroof'], d:'Three rows, seven seats and a sunroof. Room for the family without driving a van.' },
   { id:'pajero-mini',    make:'Mitsubishi', model:'Pajero Mini', year:2000, cls:'signature', seats:4, color:'Silver and blue', n:10, yt:'B0x7G69BpoY', feats:['Roof bars','Right-hand drive'], d:'A pocket-size Japanese 4×4 with the steering wheel on the right and room for four.' },
   { id:'toyota-sienna',  make:'Toyota',     model:'Sienna',      year:2012, cls:'ohana',     seats:8, color:'Silver',    n:10, yt:'FJE9WC8UpMU', feats:['Third row','Sliding doors'], d:'Eight seats and sliding doors, so everyone and their bags travel in one car.' },
   { id:'toyota-rav4',    make:'Toyota',     model:'RAV4 V6',     year:2009, cls:'roadtrip',  seats:7, color:'Gold',      n:10, yt:'djoYgz9SbUI', feats:['Third row','V6 engine'], d:'A compact SUV with V6 power and seven seats. Sits higher than a sedan and is easy to park.' },
