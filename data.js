@@ -35,3 +35,14 @@ const FAQ = [
   ['Is there a charge at the airport?','OGG parking is $24, or $48 for Sunday pick-ups because the car is parked the day before. You pay it at the airport.'],
   ['What about fuel?','Return the car with the same amount of gas you received, and please keep it above a quarter tank.'],
 ];
+// Sample bookings for the demo: car index, start day (0 is today), days, guest, documents received, place index.
+const SAMPLE = [
+  [0,0,6,'Emma Collins',1,0],[0,9,5,'Tom Rivera',0,3],[0,24,7,'Daniel Cho',1,0],
+  [1,-2,7,'The Hartley family',1,0],[1,8,6,'Nina Brooks',1,2],
+  [2,3,5,'Leo Tanaka',1,0],[2,17,5,'Owen Blake',1,1],
+  [3,-3,3,'Grace Owens',1,0],[3,1,8,'The Kim family',0,6],
+  [4,-1,8,'Marcus Webb',1,0],[5,2,7,'Sofia Lindgren',1,1],
+  [6,-4,4,'Paul Jensen',1,0],[6,6,6,'Amy Foster',0,3],
+  [7,0,9,'Ravi Menon',1,0],[7,22,6,'Priya Shah',0,2],
+  [8,4,5,'Julia Novak',1,0],[9,-2,6,'Chris Dalton',1,2],[9,12,6,'Hannah Reid',1,0],
+];
