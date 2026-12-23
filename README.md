@@ -1,3 +1,3 @@
 # Presto Rides design preview
 
-Four design concepts for a Maui car rental. This is a demo, not the official website. The quote form does not send anything.
+A clickable design concept for a Maui car rental. This is a demo, not the official website. It does not send or store any data, and the bookings in the staff panel are made up.
