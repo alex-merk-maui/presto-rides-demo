@@ -26,7 +26,7 @@ const EXTRAS = [ // sample items and prices
   { id:'beach',   name:'Beach set',      sub:'Two chairs, umbrella, cooler', price:12 },
   { id:'driver',  name:'Second driver',  sub:'License and insurance needed', price:0 },
 ];
-const RULES = { minDays:5, roadTax:7.5, geTax:0.04712, young:100, card:0.045 };
+const RULES = { minDays:5, roadTax:7.5, geTax:0.04712, young:100, card:0.045, gapHours:1 }; // gapHours: time kept between two guests of one car
 const FAQ = [
   ['How long do I need to rent?','The minimum is 5 days. Shorter trips are charged at the 5-day rate. For 3 weeks or longer, ask about long-term discounts.'],
   ['What do I pay today, and what later?','You pay a deposit to reserve: $100, or 10% of the quote if it is over $1,000. The balance is due when the car is delivered. Card payments have a 4.5% surcharge.'],
@@ -35,14 +35,14 @@ const FAQ = [
   ['Is there a charge at the airport?','OGG parking is $24, or $48 for Sunday pick-ups because the car is parked the day before. You pay it at the airport.'],
   ['What about fuel?','Return the car with the same amount of gas you received, and please keep it above a quarter tank.'],
 ];
-// Sample bookings for the demo: car index, start day (0 is today), days, guest, documents received, place index.
+// Sample bookings for the demo: car index, start day (0 is today), days, guest, documents received, place index, pick-up hour, return hour.
 const SAMPLE = [
-  [0,0,6,'Emma Collins',1,0],[0,9,5,'Tom Rivera',0,3],[0,24,7,'Daniel Cho',1,0],
-  [1,-2,7,'The Hartley family',1,0],[1,8,6,'Nina Brooks',1,2],
-  [2,3,5,'Leo Tanaka',1,0],[2,17,5,'Owen Blake',1,1],
-  [3,-3,3,'Grace Owens',1,0],[3,1,8,'The Kim family',0,6],
-  [4,-1,8,'Marcus Webb',1,0],[5,2,7,'Sofia Lindgren',1,1],
-  [6,-4,4,'Paul Jensen',1,0],[6,6,6,'Amy Foster',0,3],
-  [7,0,9,'Ravi Menon',1,0],[7,22,6,'Priya Shah',0,2],
-  [8,4,5,'Julia Novak',1,0],[9,-2,6,'Chris Dalton',1,2],[9,12,6,'Hannah Reid',1,0],
+  [0,0,6,'Emma Collins',1,0,9,11],[0,6,6,'Tom Rivera',0,3,13,10],[0,24,7,'Daniel Cho',1,0,10,10],
+  [1,-2,7,'The Hartley family',1,0,10,14],[1,8,6,'Nina Brooks',1,2,11,10],
+  [2,3,5,'Leo Tanaka',1,0,12,15],[2,17,5,'Owen Blake',1,1,10,12],
+  [3,-3,3,'Grace Owens',1,0,11,10],[3,1,8,'The Kim family',0,6,9,16],
+  [4,-1,8,'Marcus Webb',1,0,14,11],[5,2,7,'Sofia Lindgren',1,1,10,13],
+  [6,-4,4,'Paul Jensen',1,0,12,14],[6,6,6,'Amy Foster',0,3,10,11],
+  [7,0,9,'Ravi Menon',1,0,13,10],[7,22,6,'Priya Shah',0,2,9,12],
+  [8,4,5,'Julia Novak',1,0,11,15],[9,-2,6,'Chris Dalton',1,2,10,12],[9,12,6,'Hannah Reid',1,0,14,10],
 ];
